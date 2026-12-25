@@ -8,7 +8,6 @@ Different models handled the task differently — results are saved as separate 
 
 | File | Preview | Description | Run |
 |---|---|---|---|
-| [`azure_eye.py`](../../azure_eye.py) | [![azure_eye](../../previews/azure_eye.png)](../../previews/azure_eye.png) | Base / reference implementation | `python azure_eye.py` |
 | [`azure_eyealisaai.py`](./azure_eyealisaai.py) | [![alisa](../../previews/azure_eyealisaai.png)](../../previews/azure_eyealisaai.png) | Alisa AI (Yandex) version | `python azure_eyealisaai.py` |
 | [`azure_eyecloude.py`](./azure_eyecloude.py) | [![claude](../../previews/azure_eyecloude.png)](../../previews/azure_eyecloude.png) | Claude (Anthropic) version | `python azure_eyecloude.py` |
 | [`azure_eyedeepseek.py`](./azure_eyedeepseek.py) | [![deepseek](../../previews/azure_eyedeepseek.png)](../../previews/azure_eyedeepseek.png) | DeepSeek version | `python azure_eyedeepseek.py` |
