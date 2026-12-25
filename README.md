@@ -11,7 +11,6 @@ The repository is continuously updated with personal scripts, automation tools, 
 As the project grows, content is grouped by topic (folders/prefixes):
 
 - **Personal projects & utilities** — custom scripts, tools, and solutions for specific tasks.
-- **`azure_eye*`** — a collection of 3D spherical gothic ASCII eye implementations (LLM test & comparison).
 - **`graphics/` / visual** — procedural graphics, animations, rendering.
 - **`experiments/`** — LLM tests, benchmarks, unconventional ideas, and prototypes.
 - **`games/` / interactive** — mini-games and interactive scenes.
